@@ -1,4 +1,1 @@
-.layout{display: flex; width: 1400px}
-.layout>div{width: 900px; padding: 40px}
-h1{color: gren}
-p{font-size: 18pixels}
+body { width: 1200px; margin: 30px; font-family: Arial, sans-serif; }

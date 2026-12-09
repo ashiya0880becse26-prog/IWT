@@ -1,34 +1,49 @@
 body {
-  margin: 40px;
-  background: #edf5f2;
-  color: #263b33;
-  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #26382e;
+  background: #faf8ed;
+  font: 17px/1.7 Arial, sans-serif;
 }
-.profile {
-  max-width: 650px;
-  padding: 28px;
+header {
+  background: #2e5640;
+  color: white;
+  padding: 28px 6%;
+}
+header h1 {
+  margin: 0;
+}
+nav {
+  display: flex;
+  gap: 24px;
+  margin-top: 12px;
+}
+nav a {
+  color: white;
+}
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+section {
+  margin-bottom: 30px;
+}
+.activities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.activities article {
+  flex: 1 1 220px;
   background: white;
-  border-top: 8px solid #26725d;
-  font-family: Georgia, serif;
+  padding: 20px;
+  border: 1px solid #c6d0ba;
 }
-p {
-  line-height: 1.8;
+a {
+  color: #28593d;
 }
-.highlight {
-  color: #9a351d;
-  font-weight: bold;
-}
-#priority {
-  color: #176340;
-}
-.profile p.note {
-  background: #fff2bd;
-  padding: 12px;
-}
-input[type="email"] {
-  display: block;
-  margin-top: 8px;
-  padding: 10px;
-  border: 2px dashed #278558;
-  font: inherit;
+footer {
+  border-top: 1px solid #c6d0ba;
+  text-align: center;
+  padding: 15px;
 }
